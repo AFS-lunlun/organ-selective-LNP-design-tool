@@ -1,0 +1,5 @@
+rdkit==2026.03.6
+scikit-learn==1.6.1
+numpy==1.26.4
+pandas==2.2.3
+joblib
